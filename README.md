@@ -26,7 +26,7 @@ Test technicians routinely spend hours re-seating devices, swapping cables, and 
 ## 2. System Architecture
 ```
 TestTrace Guard operates as a deterministic-first, LLM-augmented audit pipeline. Every finding is mathematically grounded before entering the reasoning tier.
-┌───────────────────────────────────┐
+                          ┌───────────────────────────────────┐
                           │     Raw Investigation Package     │
                           │ (measurements, limits, history)   │
                           └─────────────────┬─────────────────┘
